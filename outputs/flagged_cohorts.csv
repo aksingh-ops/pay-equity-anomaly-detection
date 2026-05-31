@@ -1,0 +1,6 @@
+department,grade,gender,n,avg_residual_pct,p_value,flagged
+Finance,VP,Female,15,-5.25,0.0095,True
+Operations,Analyst,Female,23,-6.85,0.0037,True
+Risk Analytics,Associate,Female,33,-5.7,0.0015,True
+Risk Analytics,Director,Male,14,-5.96,0.0364,True
+Technology,Analyst,Female,44,-5.34,0.0008,True

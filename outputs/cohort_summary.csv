@@ -1,0 +1,43 @@
+department,grade,gender,n,avg_residual_pct,p_value,flagged
+Compliance,Analyst,Male,18,-4.82,0.1173,False
+Compliance,Analyst,Female,19,0.91,0.7397,False
+Compliance,Associate,Male,20,1.67,0.4655,False
+Compliance,Associate,Female,15,4.75,0.0669,False
+Compliance,VP,Male,13,0.41,0.91,False
+Compliance,VP,Female,15,2.6,0.371,False
+Compliance,Director,Female,8,2.33,0.528,False
+Finance,Analyst,Male,27,-3.73,0.1363,False
+Finance,Analyst,Female,30,3.65,0.1215,False
+Finance,Associate,Male,26,2.55,0.1568,False
+Finance,Associate,Female,19,4.84,0.0986,False
+Finance,VP,Male,22,-2.39,0.1844,False
+Finance,VP,Female,15,-5.25,0.0095,True
+HCM,Analyst,Male,14,-0.32,0.9158,False
+HCM,Analyst,Female,16,-0.66,0.8263,False
+HCM,Associate,Male,9,0.11,0.9753,False
+HCM,Associate,Female,13,0.82,0.7613,False
+HCM,VP,Female,12,1.73,0.5692,False
+Operations,Analyst,Male,35,2.47,0.1971,False
+Operations,Analyst,Female,23,-6.85,0.0037,True
+Operations,Associate,Male,29,-0.69,0.6999,False
+Operations,Associate,Female,27,1.62,0.391,False
+Operations,VP,Male,17,3.34,0.1762,False
+Operations,VP,Female,13,6.05,0.0832,False
+Operations,Director,Male,16,-2.46,0.3647,False
+Operations,Director,Female,12,-3.11,0.2824,False
+Risk Analytics,Analyst,Male,28,1.84,0.4632,False
+Risk Analytics,Analyst,Female,35,4.01,0.0756,False
+Risk Analytics,Associate,Male,33,2.24,0.2232,False
+Risk Analytics,Associate,Female,33,-5.7,0.0015,True
+Risk Analytics,VP,Male,11,-1.74,0.3643,False
+Risk Analytics,VP,Female,15,1.25,0.6199,False
+Risk Analytics,Director,Male,14,-5.96,0.0364,True
+Risk Analytics,Director,Female,10,1.87,0.5683,False
+Technology,Analyst,Male,45,-1.51,0.3795,False
+Technology,Analyst,Female,44,-5.34,0.0008,True
+Technology,Associate,Male,41,4.88,0.0045,False
+Technology,Associate,Female,36,-2.07,0.1695,False
+Technology,VP,Male,36,1.64,0.3231,False
+Technology,VP,Female,32,4.71,0.0089,False
+Technology,Director,Male,14,-0.08,0.9802,False
+Technology,Director,Female,9,-1.67,0.6166,False
